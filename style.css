@@ -1,0 +1,75 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+  background: black;
+}
+
+/* Video background */
+#bgvideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -2;
+  object-fit: cover;
+}
+
+/* Bintang */
+#stars {
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: -1;
+  background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  animation: starAnim 60s linear infinite;
+}
+
+@keyframes starAnim {
+  from { background-position: 0 0; }
+  to { background-position: -1000px 500px; }
+}
+
+/* Tengah konten */
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Avatar */
+.avatar {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  box-shadow: 0 0 10px white;
+}
+
+/* Judul */
+.glow {
+  font-size: 2.5em;
+  text-shadow: 0 0 10px #fff, 0 0 30px #0ff;
+  margin: 10px 0;
+}
+
+/* Link sosial */
+.links {
+  margin-top: 20px;
+}
+
+.links a {
+  margin: 0 15px;
+  transition: transform 0.2s ease;
+}
+
+.links a:hover {
+  transform: scale(1.2);
+}
